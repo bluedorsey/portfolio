@@ -520,9 +520,9 @@ img,video,canvas,svg{max-width:100%}
 <nav class="g-nav" aria-label="Primary">
   <a class="g-logo" href="#hero" aria-label="Ashutosh Sahu, home">Ashutosh Sahu</a>
   <span class="g-hud" aria-hidden="true"><span>IST <b id="hudT">--:--:--</b></span><i>·</i><span>FPS <b id="hudF">--</b></span><i>·</i><span>SCR <b id="hudS">000%</b></span></span>
-  <div class="g-links"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="documents/Ashutosh_Sahu_Resume.pdf" download="Ashutosh_Sahu_Resume.pdf">Résumé</a></div>
+  <div class="g-links"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="documents/Ashutosh_Sahu_Resume.pdf" target="_blank" rel="noopener">Résumé</a></div>
   <div class="g-right"><button class="g-k" id="gK" type="button" aria-label="Open command menu" aria-keyshortcuts="Control+K Meta+K">⌘K</button><a class="g-cta" href="#talk">Let’s talk</a><button class="g-menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="gDrop"></button></div>
-  <div class="g-drop" id="gDrop"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="documents/Ashutosh_Sahu_Resume.pdf" download="Ashutosh_Sahu_Resume.pdf">Résumé</a><a href="#contact">Contact</a></div>
+  <div class="g-drop" id="gDrop"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="documents/Ashutosh_Sahu_Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="#contact">Contact</a></div>
 </nav>
 
 <main>
@@ -530,7 +530,7 @@ img,video,canvas,svg{max-width:100%}
   <h1 class="h-name" aria-label="Ashutosh Sahu, AI Engineer"><span class="h-stack" aria-hidden="true"><span class="h-w h-w1"><span class="h-sq"><span>A</span><span>s</span><span>h</span><span>u</span><span>t</span><span>o</span><span>s</span><span>h</span></span></span><img class="h-photo" src="assets/ashutosh-sahu.png" alt="Portrait of Ashutosh Sahu" draggable="false"><span class="h-w h-w2"><span class="h-sq"><span>S</span><span>a</span><span>h</span><span>u</span></span></span></span></h1>
   <p class="h-eb h-fade">AI Engineer &amp; Android Developer</p>
   <div class="h-st h-fade"><p class="h-st1">Building practical AI-powered products, mobile applications and RAG systems.</p><p class="h-st2">Mobile frontend, AI integration, backend services, retrieval pipelines and cloud-connected apps.</p></div>
-  <div class="h-ctas h-fade"><a class="h-btn h-btn--solid" href="#work">View projects</a><a class="h-btn" href="documents/Ashutosh_Sahu_Resume.pdf" download="Ashutosh_Sahu_Resume.pdf">Résumé ↓</a><a class="h-btn" href="https://github.com/bluedorsey" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <div class="h-ctas h-fade"><a class="h-btn h-btn--solid" href="#work">View projects</a><a class="h-btn" href="documents/Ashutosh_Sahu_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a><a class="h-btn" href="https://github.com/bluedorsey" target="_blank" rel="noopener">GitHub ↗</a></div>
   <p class="h-scroll h-fade">Generative AI · RAG · Kotlin · Android · Python · On-device AI</p>
 </section>
 
@@ -1194,7 +1194,7 @@ applyPal(PAL[0]);resize();setTimeout(focusIn,50);requestAnimationFrame(tick);
      tags.forEach(function(tg,i){tg.classList.toggle('on',p>.5+i*.11)});stamp.classList.toggle('on',r.top<innerHeight*.5)}
     requestAnimationFrame(frame)})()}}
  // command palette
- var items=[['About','#about','Section'],['Skills','#skills','Section'],['Projects — 3D depot','#work','Section'],['Case studies','#projects','Section'],['VitalVault','#p-vitalvault','Project'],['Pragya','#p-pragya','Project'],['ViaSpaze','#p-viaspaze','Project'],['Experience','#experience','Section'],['Education','#education','Section'],['Résumé (PDF)','documents/Ashutosh_Sahu_Resume.pdf','Download'],['Let’s talk','#talk','Section'],['Contact','#contact','Section'],['GitHub — bluedorsey','https://github.com/bluedorsey','Link ↗'],['VitalVault repository','https://github.com/bluedorsey/VitalVault','Link ↗'],['ViaSpaze website','https://viaspaze.in','Link ↗']];
+ var items=[['About','#about','Section'],['Skills','#skills','Section'],['Projects — 3D depot','#work','Section'],['Case studies','#projects','Section'],['VitalVault','#p-vitalvault','Project'],['Pragya','#p-pragya','Project'],['ViaSpaze','#p-viaspaze','Project'],['Experience','#experience','Section'],['Education','#education','Section'],['Résumé (PDF)','documents/Ashutosh_Sahu_Resume.pdf','PDF ↗'],['Let’s talk','#talk','Section'],['Contact','#contact','Section'],['GitHub — bluedorsey','https://github.com/bluedorsey','Link ↗'],['VitalVault repository','https://github.com/bluedorsey/VitalVault','Link ↗'],['ViaSpaze website','https://viaspaze.in','Link ↗']];
  var kp=document.createElement('div');kp.className='kp';kp.setAttribute('role','dialog');kp.setAttribute('aria-modal','true');kp.setAttribute('aria-label','Command menu');
  kp.innerHTML='<div class="kp-box"><input class="kp-in" type="text" placeholder="Jump to a section or project…" aria-label="Search"><ul class="kp-list" role="listbox"></ul><div class="kp-foot"><span><b>↑↓</b> Navigate</span><span><b>↵</b> Open</span><span><b>esc</b> Close</span></div></div>';
  document.body.appendChild(kp);var inp=kp.querySelector('.kp-in'),list=kp.querySelector('.kp-list'),sel=0,cur=[];
